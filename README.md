@@ -1,59 +1,15 @@
-```javascript
-class Developer {
-  constructor() {
-    this.name = "Jacob Ilagan";
-    this.title = "Full Stack Developer";
-    this.company = "Kenilworth Media Inc.";
-    this.location = "Toronto, Ontario, Canada";
+# Jacob Ilagan
 
-    this.education = {
-      inProgress: "Advanced Diploma — Computer Programming & Analysis @ Seneca Polytechnic (2026)",
-      completed: "HBA Philosophy & Political Science @ University of Toronto (2023)"
-    };
+Full Stack Developer · Toronto, Canada
 
-    this.experience = [
-      {
-        role: "Full Stack Developer",
-        company: "Kenilworth Media Inc.",
-        period: "July 2025 – Present",
-        highlights: [
-          "Auth0 SSO across 3 platforms (192K users)",
-          "Angular 19 standalone architecture migration",
-          "GraphQL integration: VetMedTeam ↔ PathLMS",
-          "Sole dev: n8n AI newsletter pipeline (RSS → AI parsing → Supabase → email) targeting 6-figure subscription revenue",
-          "Flagged PCI DSS violation → proposed fix saving $20K+/yr"
-        ]
-      },
-      {
-        role: "Full Stack Developer (Freelance)",
-        period: "Dec 2025 – Present",
-        highlights: [
-          "RAG-based AI parts recommendation system (Python/FastAPI + LangChain)",
-          "Semantic search over 2,000+ products via ChromaDB/Pinecone",
-          "B2B e-commerce platform w/ QuickBooks Desktop integration"
-        ]
-      },
-      {
-        role: "Full Stack Developer Intern",
-        company: "Ontario Public Service",
-        period: "May 2024 – Aug 2025",
-        highlights: [
-          "GoCloud cost estimation app (React + Cosmos DB) — 100+ estimates/month",
-          ".NET + SQL Server enterprise apps — 10–20% perf improvement"
-        ]
-      }
-    ];
+Building production systems for veterinary intelligence, wholesale distribution, and government services. I tend to be the sole technical lead on projects from day one.
 
-    this.techStack = {
-      frontend:    ["Angular 19", "React", "TypeScript", "RxJS"],
-      backend:     ["C#/.NET 8", "Node.js", "FastAPI", "GraphQL"],
-      ai:          ["LangChain", "RAG", "n8n", "Vector Embeddings", "ChromaDB", "Pinecone"],
-      database:    ["SQL Server", "PostgreSQL", "Supabase", "MongoDB", "Cosmos DB"],
-      cloud:       ["Azure", "AWS", "Docker"],
-      auth:        ["Auth0", "OAuth2", "JWT", "SSO"]
-    };
-  }
-}
+**Currently at:** Kenilworth Media — AI workflows, Auth0 migrations, payment compliance.
 
-const jacob = new Developer();
-```
+**Freelance:** WooCommerce B2B stores with QuickBooks sync, daily reporting automation, Python analytics.
+
+**Side project:** I built and self-hosted an autonomous AI agent on a Linux VPS, connected it to Telegram, and put it on a cron schedule. It lives there 24/7. You can message it at [@codepker_bot](https://t.me/codepker_bot).
+
+### Stack
+
+TypeScript, Python, C#, React, Next.js, Angular, .NET, FastAPI, PostgreSQL, SQL Server, Cosmos DB, Azure, Docker, Linux VPS, n8n, Auth0, Azure OpenAI
